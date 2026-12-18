@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="860" height="335" viewBox="0 0 860 335" role="img" aria-labelledby="title desc">
+<title id="title">BicycleDriving   /   Time to encode 96 frames</title><desc id="desc">All three encodes without the rectangle search finished sooner than the fastest encode with the search.</desc>
+<rect x="0" y="0" width="860.00" height="335" fill="#f6f9fa" rx="12"/>
+<g font-family="Segoe UI, Arial, sans-serif">
+<text x="28" y="39" font-size="23" font-weight="700" text-anchor="start" fill="#142e42">BicycleDriving   /   Time to encode 96 frames</text>
+<text x="28" y="70" font-size="17" font-weight="400" text-anchor="start" fill="#40596b">Seconds per complete encode, in the order measured</text>
+<text x="28" y="110" font-size="17" font-weight="400" text-anchor="start" fill="#40596b">1</text>
+<text x="63" y="110" font-size="17" font-weight="600" text-anchor="start" fill="#142e42">Search on</text>
+<rect x="174" y="93" width="578.30" height="21" fill="#142e42" rx="3"/>
+<text x="764" y="110" font-size="17" font-weight="600" text-anchor="start" fill="#142e42">8.504</text>
+<text x="28" y="148" font-size="17" font-weight="400" text-anchor="start" fill="#40596b">2</text>
+<text x="63" y="148" font-size="17" font-weight="600" text-anchor="start" fill="#00695e">Search off</text>
+<rect x="174" y="131" width="374.20" height="21" fill="#00695e" rx="3"/>
+<text x="560" y="148" font-size="17" font-weight="600" text-anchor="start" fill="#142e42">5.503</text>
+<text x="28" y="186" font-size="17" font-weight="400" text-anchor="start" fill="#40596b">3</text>
+<text x="63" y="186" font-size="17" font-weight="600" text-anchor="start" fill="#00695e">Search off</text>
+<rect x="174" y="169" width="395.95" height="21" fill="#00695e" rx="3"/>
+<text x="582" y="186" font-size="17" font-weight="600" text-anchor="start" fill="#142e42">5.823</text>
+<text x="28" y="224" font-size="17" font-weight="400" text-anchor="start" fill="#40596b">4</text>
+<text x="63" y="224" font-size="17" font-weight="600" text-anchor="start" fill="#142e42">Search on</text>
+<rect x="174" y="207" width="479.91" height="21" fill="#142e42" rx="3"/>
+<text x="666" y="224" font-size="17" font-weight="600" text-anchor="start" fill="#142e42">7.057</text>
+<text x="28" y="262" font-size="17" font-weight="400" text-anchor="start" fill="#40596b">5</text>
+<text x="63" y="262" font-size="17" font-weight="600" text-anchor="start" fill="#142e42">Search on</text>
+<rect x="174" y="245" width="537.05" height="21" fill="#142e42" rx="3"/>
+<text x="723" y="262" font-size="17" font-weight="600" text-anchor="start" fill="#142e42">7.898</text>
+<text x="28" y="300" font-size="17" font-weight="400" text-anchor="start" fill="#40596b">6</text>
+<text x="63" y="300" font-size="17" font-weight="600" text-anchor="start" fill="#00695e">Search off</text>
+<rect x="174" y="283" width="398.83" height="21" fill="#00695e" rx="3"/>
+<text x="585" y="300" font-size="17" font-weight="600" text-anchor="start" fill="#142e42">5.865</text>
+</g></svg>

@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="860" height="355" viewBox="0 0 860 355" role="img" aria-labelledby="title desc">
+<title id="title">Test Video 1   /   Concurrent decoding</title><desc id="desc">With a limit of one group the new decoder took 45.74 seconds. At eight it took 8.23 seconds, with an increase in median CPU time from 54.56 to 62.66 seconds.</desc>
+<rect x="0" y="0" width="860.00" height="355" fill="#f6f9fa" rx="12"/>
+<g font-family="Segoe UI, Arial, sans-serif">
+<text x="28" y="39" font-size="23" font-weight="700" text-anchor="start" fill="#142e42">Test Video 1   /   Concurrent decoding</text>
+<text x="28" y="69" font-size="17" font-weight="400" text-anchor="start" fill="#40596b">Median seconds for the same 398 frames   ·   Three decodes per limit</text>
+<rect x="28" y="91" width="15.00" height="15" fill="#00695e" rx="3"/>
+<text x="51" y="105" font-size="17" font-weight="600" text-anchor="start" fill="#142e42">Elapsed time</text>
+<rect x="206" y="91" width="15.00" height="15" fill="#142e42" rx="3"/>
+<text x="229" y="105" font-size="17" font-weight="600" text-anchor="start" fill="#142e42">Process CPU time</text>
+<text x="28" y="155" font-size="17" font-weight="600" text-anchor="start" fill="#142e42">1 group</text>
+<rect x="136" y="130" width="451.87" height="16" fill="#00695e" rx="3"/>
+<text x="598" y="144" font-size="16" font-weight="600" text-anchor="start" fill="#00695e">45.74</text>
+<rect x="136" y="150" width="539.08" height="16" fill="#142e42" rx="3"/>
+<text x="685" y="164" font-size="16" font-weight="600" text-anchor="start" fill="#142e42">54.56</text>
+<text x="28" y="210" font-size="17" font-weight="600" text-anchor="start" fill="#142e42">2 groups</text>
+<rect x="136" y="185" width="228.87" height="16" fill="#00695e" rx="3"/>
+<text x="375" y="199" font-size="16" font-weight="600" text-anchor="start" fill="#00695e">23.16</text>
+<rect x="136" y="205" width="538.61" height="16" fill="#142e42" rx="3"/>
+<text x="685" y="219" font-size="16" font-weight="600" text-anchor="start" fill="#142e42">54.52</text>
+<text x="28" y="265" font-size="17" font-weight="600" text-anchor="start" fill="#142e42">4 groups</text>
+<rect x="136" y="240" width="127.77" height="16" fill="#00695e" rx="3"/>
+<text x="274" y="254" font-size="16" font-weight="600" text-anchor="start" fill="#00695e">12.93</text>
+<rect x="136" y="260" width="545.25" height="16" fill="#142e42" rx="3"/>
+<text x="691" y="274" font-size="16" font-weight="600" text-anchor="start" fill="#142e42">55.19</text>
+<text x="28" y="320" font-size="17" font-weight="600" text-anchor="start" fill="#142e42">8 groups</text>
+<rect x="136" y="295" width="81.33" height="16" fill="#00695e" rx="3"/>
+<text x="227" y="309" font-size="16" font-weight="600" text-anchor="start" fill="#00695e">8.23</text>
+<rect x="136" y="315" width="619.04" height="16" fill="#142e42" rx="3"/>
+<text x="765" y="329" font-size="16" font-weight="600" text-anchor="start" fill="#142e42">62.66</text>
+</g></svg>
