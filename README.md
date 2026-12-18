@@ -1,6 +1,8 @@
 # James Alfred Fothergill-Brown
 
-Open to work in software development, data management and automation.
+My experience includes Excel automation with Visual Basic and AI-assisted software development in C++. I use automated tests and benchmarks to verify data integrity and measure performance.
+
+Open to roles in software development, data management and automation.
 
 ## [VHENG](https://github.com/djwolfloup/VHENG) · Lossless video and grayscale compression
 
