@@ -1,8 +1,8 @@
 # James Alfred Fothergill-Brown
 
-My experience includes Excel automation with Visual Basic and AI-assisted software development in C++. I use automated tests and benchmarks to verify data integrity and measure performance.
+Experienced QA, department/operations management (lots of VB/Excel), AI-assisted software development in C++. I like designing, testing, and benchmarking data pipeline processes to verify data integrity and challenge performance.
 
-Open to roles in software development, data management and automation.
+Open for hire.
 
 ## [VHENG](https://github.com/djwolfloup/VHENG) · Lossless video and grayscale compression
 
