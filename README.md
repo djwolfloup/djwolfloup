@@ -1,6 +1,8 @@
 # James Alfred Fothergill-Brown
 
-I build compression software and test what it costs to save a byte. I’m looking for work in software development, performance engineering or test automation.
+I wrote a lot of my early code in Visual Basic, mostly in Excel. I’m still drawn to problems where changing how the data is organized makes the rest of the work simpler.
+
+I’m open to work in software development, data management and automation.
 
 ## [VHENG](https://github.com/djwolfloup/VHENG) · Lossless video and grayscale compression
 
