@@ -8,11 +8,19 @@ I build compression software and test what it costs to save a byte. I’m lookin
 
 I led VHENG from an experiment in image geometry to a [Windows release candidate](https://github.com/djwolfloup/VHENG/releases/tag/format50-rc5). I designed the experiments, set the requirements for exact reconstruction and decided which changes to ship. I used AI extensively for implementation, debugging and analysis.
 
-### A decision that changed the design
+### Three engineering decisions
 
-A 16-bit depth image can represent 65,536 values. The first 96 frames I examined from Freiburg Desk used just **457**. How much could I save by predicting each value’s position in a sorted list?
+Each study includes the original trial measurements, the trade-off I made and the code that shipped.
 
-VHENG can now choose a [reversible palette](https://github.com/djwolfloup/VHENG/blob/main/docs/TECHNICAL-MANUAL.md#7-reversible-grayscale-palettes) for each group of up to 48 frames. The encoder counts the cost of storing the list. On the full 595-frame sequence, VHENG used less than half the space of FFV1 and took about 0.03 seconds longer to encode.
+| Case study | What I learned |
+| :--- | :--- |
+| [When to remove a search](https://github.com/djwolfloup/djwolfloup/blob/main/studies/rectangles.md) | On BicycleDriving, dropping a rectangle search cut encode time by **26.3%** at a cost of 1,068 bytes. |
+| [Why the order of 457 values mattered](https://github.com/djwolfloup/djwolfloup/blob/main/studies/depth.md) | On 96 depth frames, predicting sorted ranks with a spatial predictor saved **54.9%** against the native prototype. Ordering by frequency made the archive larger. |
+| [How to decode groups in parallel](https://github.com/djwolfloup/djwolfloup/blob/main/studies/groups.md) | A prototype decoded the same 398 frames **5.56× as fast** with eight groups in flight. I measured the extra CPU time and memory that took. |
+
+### How the release candidate performed
+
+On all 595 frames of Freiburg Desk, VHENG used less than half the space of FFV1 and took about 0.03 seconds longer to encode.
 
 | Freiburg Desk · 16-bit depth | Archive | Encode | Decode |
 | :--- | ---: | ---: | ---: |
@@ -27,7 +35,7 @@ Across the [55-input suite](https://djwolfloup.github.io/VHENG/BENCHMARKS.html),
 ### Explore the work
 
 - [Run a 49-frame example](https://github.com/djwolfloup/VHENG#verify-the-download) to check a full group and a final one-frame group.
-- [Read the motion search](https://github.com/djwolfloup/VHENG/blob/main/detail/spatial/QuarterMotion.hpp) or [inspect CPU detection](https://github.com/djwolfloup/VHENG/blob/main/detail/spatial/ProcessorCapacity.hpp).
+- [Inspect the Windows build and reconstruction checks](https://github.com/djwolfloup/VHENG/actions/workflows/verify.yml) or [read the motion search](https://github.com/djwolfloup/VHENG/blob/main/detail/spatial/QuarterMotion.hpp).
 - [Audit the trial records](https://github.com/djwolfloup/VHENG/tree/main/docs/evidence) or [compare two 8K recordings](https://djwolfloup.github.io/VHENG/8K.html).
 
 My next question is about energy. When does storing and moving fewer bytes repay the extra electricity spent encoding and decoding them?
